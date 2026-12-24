@@ -43,6 +43,7 @@ final class CoreManager {
             guard mode != oldValue else { return }
             UserDefaults.standard.set(mode.rawValue, forKey: Self.modeKey)
             updateProxyGroups()
+            ControlBridge.publish()
             // 从内核同步来的修改无需再推回内核
             guard !isSyncing else { return }
             enqueue { await self.patch(["mode": self.mode.rawValue]) }
@@ -53,6 +54,7 @@ final class CoreManager {
     private(set) var isTunEnabled: Bool {
         didSet {
             UserDefaults.standard.set(isTunEnabled, forKey: Self.tunKey)
+            ControlBridge.publish()
         }
     }
 

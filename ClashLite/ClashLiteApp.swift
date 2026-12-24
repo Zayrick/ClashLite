@@ -7,22 +7,6 @@
 
 import SwiftUI
 
-nonisolated enum ProxyMode: String, CaseIterable, Identifiable, Codable {
-    case rule
-    case global
-    case direct
-
-    var id: Self { self }
-
-    var title: String {
-        switch self {
-        case .rule: String(localized: "Rule")
-        case .global: String(localized: "Global")
-        case .direct: String(localized: "Direct")
-        }
-    }
-}
-
 final class AppDelegate: NSObject, NSApplicationDelegate {
     func applicationShouldTerminate(_ sender: NSApplication) -> NSApplication.TerminateReply {
         // 注销、关机等由系统发出的退出请求不弹窗，避免阻塞
@@ -56,6 +40,8 @@ struct ClashLiteApp: App {
         let wiFiAutoSwitch = WiFiAutoSwitch(profileStore: profileStore)
         let core = CoreManager(profileStore: profileStore)
         wiFiAutoSwitch.attach(core)
+        // 控制中心控制项（macOS 26 起）
+        ControlBridge.attach(core)
         // 手动或自动更新正在使用的订阅后，重新加载内核
         profileStore.onUpdate = { [weak profileStore, weak core] name in
             if profileStore?.selectedName == name {

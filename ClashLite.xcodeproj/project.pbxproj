@@ -7,14 +7,61 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		CC172002307B398D00C2C81D /* ClashLiteControls.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = CC172001307B398D00C2C81D /* ClashLiteControls.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		CC1710F0307B398D00C2C81D /* Yams in Frameworks */ = {isa = PBXBuildFile; productRef = CC1710F1307B398D00C2C81D /* Yams */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		CC172011307B398D00C2C81D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CC17100A307B398D00C2C81D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CC172010307B398D00C2C81D;
+			remoteInfo = ClashLiteControls;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		CC172006307B398D00C2C81D /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				CC172002307B398D00C2C81D /* ClashLiteControls.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
+		CC172001307B398D00C2C81D /* ClashLiteControls.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ClashLiteControls.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		CC171012307B398D00C2C81D /* ClashLite.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ClashLite.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		CC172005307B398D00C2C81D /* Exceptions for "ClashLiteControls" folder in "ClashLiteControls" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = CC172010307B398D00C2C81D /* ClashLiteControls */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		CC172003307B398D00C2C81D /* Shared */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		CC172004307B398D00C2C81D /* ClashLiteControls */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				CC172005307B398D00C2C81D /* Exceptions for "ClashLiteControls" folder in "ClashLiteControls" target */,
+			);
+			path = ClashLiteControls;
+			sourceTree = "<group>";
+		};
 		CC171014307B398D00C2C81D /* ClashLite */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = ClashLite;
@@ -29,6 +76,11 @@
 				CC1710F0307B398D00C2C81D /* Yams in Frameworks */,
 			);
 		};
+		CC172008307B398D00C2C81D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -36,6 +88,8 @@
 			isa = PBXGroup;
 			children = (
 				CC171014307B398D00C2C81D /* ClashLite */,
+				CC172003307B398D00C2C81D /* Shared */,
+				CC172004307B398D00C2C81D /* ClashLiteControls */,
 				CC171013307B398D00C2C81D /* Products */,
 			);
 			sourceTree = "<group>";
@@ -44,6 +98,7 @@
 			isa = PBXGroup;
 			children = (
 				CC171012307B398D00C2C81D /* ClashLite.app */,
+				CC172001307B398D00C2C81D /* ClashLiteControls.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -51,6 +106,25 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		CC172010307B398D00C2C81D /* ClashLiteControls */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CC172015307B398D00C2C81D /* Build configuration list for PBXNativeTarget "ClashLiteControls" */;
+			buildPhases = (
+				CC172007307B398D00C2C81D /* Sources */,
+				CC172008307B398D00C2C81D /* Frameworks */,
+				CC172009307B398D00C2C81D /* Resources */,
+			);
+			buildRules = (
+			);
+			fileSystemSynchronizedGroups = (
+				CC172003307B398D00C2C81D /* Shared */,
+				CC172004307B398D00C2C81D /* ClashLiteControls */,
+			);
+			name = ClashLiteControls;
+			productName = ClashLiteControls;
+			productReference = CC172001307B398D00C2C81D /* ClashLiteControls.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 		CC171011307B398D00C2C81D /* ClashLite */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = CC17101D307B398E00C2C81D /* Build configuration list for PBXNativeTarget "ClashLite" */;
@@ -58,11 +132,16 @@
 				CC17100E307B398D00C2C81D /* Sources */,
 				CC17100F307B398D00C2C81D /* Frameworks */,
 				CC171010307B398D00C2C81D /* Resources */,
+				CC172006307B398D00C2C81D /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
+			dependencies = (
+				CC172012307B398D00C2C81D /* PBXTargetDependency */,
+			);
 			fileSystemSynchronizedGroups = (
 				CC171014307B398D00C2C81D /* ClashLite */,
+				CC172003307B398D00C2C81D /* Shared */,
 			);
 			name = ClashLite;
 			packageProductDependencies = (
@@ -83,6 +162,9 @@
 				LastUpgradeCheck = 2700;
 				TargetAttributes = {
 					CC171011307B398D00C2C81D = {
+						CreatedOnToolsVersion = 27.0;
+					};
+					CC172010307B398D00C2C81D = {
 						CreatedOnToolsVersion = 27.0;
 					};
 				};
@@ -108,11 +190,17 @@
 			projectRoot = "";
 			targets = (
 				CC171011307B398D00C2C81D /* ClashLite */,
+				CC172010307B398D00C2C81D /* ClashLiteControls */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		CC172009307B398D00C2C81D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
 		CC171010307B398D00C2C81D /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			files = (
@@ -121,6 +209,11 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		CC172007307B398D00C2C81D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
 		CC17100E307B398D00C2C81D /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			files = (
@@ -128,7 +221,79 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		CC172012307B398D00C2C81D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CC172010307B398D00C2C81D /* ClashLiteControls */;
+			targetProxy = CC172011307B398D00C2C81D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		CC172013307B398D00C2C81D /* Debug configuration for PBXNativeTarget "ClashLiteControls" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ClashLiteControls/ClashLiteControls.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 92DWFLY372;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ClashLiteControls/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ClashLite;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 0.3.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.oxi.ClashLite.Controls;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		CC172014307B398D00C2C81D /* Release configuration for PBXNativeTarget "ClashLiteControls" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ClashLiteControls/ClashLiteControls.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 92DWFLY372;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ClashLiteControls/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ClashLite;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 0.3.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.oxi.ClashLite.Controls;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
 		CC17101B307B398E00C2C81D /* Debug configuration for PBXProject "ClashLite" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -254,6 +419,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ClashLite/ClashLite.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
@@ -291,6 +457,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ClashLite/ClashLite.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
@@ -326,6 +493,14 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		CC172015307B398D00C2C81D /* Build configuration list for PBXNativeTarget "ClashLiteControls" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CC172013307B398D00C2C81D /* Debug configuration for PBXNativeTarget "ClashLiteControls" */,
+				CC172014307B398D00C2C81D /* Release configuration for PBXNativeTarget "ClashLiteControls" */,
+			);
+			defaultConfigurationName = Release;
+		};
 		CC17100D307B398D00C2C81D /* Build configuration list for PBXProject "ClashLite" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
