@@ -152,7 +152,8 @@ struct ClashLiteApp: App {
             }
             .keyboardShortcut("q")
         } label: {
-            Image(core.isTunEnabled ? .menuBarIconTun : .menuBarIcon)
+            // 内核未运行（含启动中、启动失败）或 TUN 关闭时显示淡色图标
+            Image(core.status == .running && core.isTunEnabled ? .menuBarIconTun : .menuBarIcon)
                 .accessibilityLabel(Text(verbatim: "ClashLite"))
         }
 
